@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create New Order</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Dietary Services</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="new-order.html" aria-current="page">Create Order</a>
+        <a href="being-made.html">Being Made</a>
+        <a href="carts.html">Bumped to Cart</a>
+        <a href="delivering.html">Delivering</a>
+        <a href="delivered.html">Delivered</a>
+      </nav>
+    </header>
+
+    <main class="order-container">
+      <h2>Create New Order</h2>
+
+      <div class="order-layout">
+        <!-- Order Summary -->
+        <section class="order-section">
+          <h3>Order Summary</h3>
+          <p>Entree: <span id="summary-entree">None selected</span></p>
+          <p>Drink: <span id="summary-drink">None selected</span></p>
+          <p>Side: <span id="summary-sides">None selected</span></p>
+          <p>Snack: <span id="summary-snack">None selected</span></p>
+        </section>
+
+        <!-- Patient Information -->
+        <section class="order-section">
+          <h3>Patient Information</h3>
+
+          <label for="floor">Floor</label>
+          <input type="text" id="floor" />
+
+          <label for="room">Room</label>
+          <input type="text" id="room" />
+
+          <label for="patient-name">Patient Name</label>
+          <input type="text" id="patient-name" />
+
+          <label for="birthday">Birthday</label>
+          <input type="date" id="birthday" />
+
+          <label for="diet">Diet</label>
+          <select id="diet">
+            <option value="">Select Diet</option>
+            <option value="Regular">Regular</option>
+            <option value="Low Sodium">Low Sodium</option>
+            <option value="Vegetarian">Vegetarian</option>
+          </select>
+        </section>
+
+        <!-- Food Choices -->
+        <section class="order-section">
+          <h3>Food Choices</h3>
+          <p>Choose a category to view available food.</p>
+          <div id="food-options">
+            <p>No category selected.</p>
+          </div>
+        </section>
+
+        <!-- Food Categories -->
+
+        <!-- Food Categories -->
+        <section class="order-section">
+          <h3>Food Categories</h3>
+          <button type="button" onclick="showFood('entree')">Entree</button>
+          <button type="button" onclick="showFood('drink')">Drink</button>
+          <button type="button" onclick="showFood('sides')">Sides</button>
+          <button type="button" onclick="showFood('snack')">Snack</button>
+        </section>
+      </div>
+
+      <div class="order-submit">
+        <button type="button" onclick="submitOrder()">Create Order</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
