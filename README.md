@@ -1,32 +1,46 @@
+
 # Dietary Services
 
-A simple hospital dietary meal ordering and delivery web application built with HTML, CSS, and JavaScript.
+**Dustin Olinger | CPSC 349 | Final Project**
 
-## Features
+## Project Goals
+
+The goal of this project was to create a web application that simulates the hospital meal ordering and delivery process. The project was inspired by my experience working in a hospital and applies concepts learned throughout this course.
+
+## Functionalities
 
 - Create patient meal orders.
-- Select entrees, drinks, sides, and snacks.
-- View order summaries.
-- Track orders through different delivery stages.
-- Move orders from Being Made to Bumped to Cart, Delivering, and Delivered.
+- Select food items and view an order summary.
+- Track orders through each stage of delivery.
 - Remove orders after pickup.
-- Save orders using browser localStorage.
+- Save orders using localStorage.
 
-## Technologies Used
+### Order Workflow
 
-- HTML
-- CSS
-- JavaScript
-- DOM Manipulation
-- localStorage
+Create Order → Being Made → Bumped to Cart → Delivering → Delivered → Picked Up
 
-## How to Run
+## Architecture and Design
 
-1. Download or clone this repository.
+The application consists of six HTML pages, a shared CSS file, and a JavaScript file.
+
+- **HTML:** Page structure and navigation.
+- **CSS:** Styling and layout.
+- **JavaScript:** DOM manipulation, event listeners, and order management.
+- **localStorage:** Saves order information in the browser.
+
+## Project Documentation
+
+GitHub: https://github.com/DustinO124/DietaryServices
+
+### Deployment and How to Run
+
+1. Download or clone the repository.
 2. Open the project folder.
 3. Open `index.html` in a web browser.
-4. Start creating and managing meal orders.
+4. Begin creating and managing orders.
 
-## Project Purpose
+No server, database, or additional dependencies are required. Use fictional patient information only.
 
-This project was created as a college front-end development assignment to practice JavaScript, DOM programming, HTML, and CSS.
+## Conclusion
+
+This project helped me apply what I learned in class to a real-world problem and better understand how HTML, CSS, and JavaScript work together.
